@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel Adinugroho</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="layout">
+
+    <div class="terminal-window">
+      <div class="terminal-titlebar">
+        <div class="window-dots">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+        </div>
+        <div class="window-title">dadinugroho@macbook — zsh</div>
+        <div class="window-dots-spacer"></div>
+      </div>
+      <div class="terminal-body">
+        <div id="terminal-output"></div>
+        <div class="terminal-input-row">
+          <span class="prompt">dadinugroho@macbook:~$&nbsp;</span>
+          <input
+            type="text"
+            id="terminal-input"
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="off"
+            spellcheck="false"
+            aria-label="Terminal input"
+          />
+        </div>
+      </div>
+      <div class="command-bar">
+        <button class="cmd-btn" data-command="help">help</button>
+        <button class="cmd-btn" data-command="about">about</button>
+        <button class="cmd-btn" data-command="skills">skills</button>
+        <button class="cmd-btn" data-command="education">education</button>
+        <button class="cmd-btn" data-command="playground">playground</button>
+        <button class="cmd-btn" data-command="contact">contact</button>
+        <button class="cmd-btn" data-command="clear">clear</button>
+      </div>
+    </div>
+
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
